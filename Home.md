@@ -5,5 +5,5 @@ Welcome to the Willson wiki!🐻
 test.willson.fun
 ```
 * 로그인 회원가입
-  * [로그인](https://github.com/Willson-2019/Willson-Server/wiki/signin)
-  * [회원가입](https://github.com/Willson-2019/Willson-Server/wiki/signup)
+  * [로그인](https://github.com/Willson-2019/Willson-Server/wiki/로그인)
+  * [회원가입](https://github.com/Willson-2019/Willson-Server/wiki/회원가입)
