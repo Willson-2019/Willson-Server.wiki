@@ -9,5 +9,5 @@ test.willson.fun
   * [회원가입](https://github.com/Willson-2019/Willson-Server/wiki/회원가입)
   * [토큰 재발행](https://github.com/Willson-2019/Willson-Server/wiki/토큰재발행)
 
-> [질문자 마이페이지](https://github.com/Willson-2019/Willson-Server/wiki/질문자-마이페이지)
-  * [공지사항](https://github.com/Willson-2019/Willson-Server/wiki/공지사항)
+> 질문자
+  * [질문자 마이페이지](https://github.com/Willson-2019/Willson-Server/wiki/질문자-마이페이지)
