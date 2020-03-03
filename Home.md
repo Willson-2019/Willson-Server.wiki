@@ -13,4 +13,5 @@ test.willson.fun
   * [질문자 마이페이지](https://github.com/Willson-2019/Willson-Server/wiki/질문자-마이페이지)
 
 > 윌스너
+  * [윌스너 신청](https://github.com/Willson-2019/Willson-Server/wiki/윌스너-신청)
   * [윌스너 마이페이지](https://github.com/Willson-2019/Willson-Server/wiki/윌스너-마이페이지)
