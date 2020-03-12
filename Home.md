@@ -22,4 +22,5 @@ test.willson.fun
 
 ***
 
-> [상태 타입] (https://github.com/Willson-2019/Willson-Server/wiki/enum-type)
+> 기타
+  * [상태 타입] (https://github.com/Willson-2019/Willson-Server/wiki/enum-type)
