@@ -12,6 +12,7 @@ test.willson.fun
 
 > 질문자
   * [질문자 고민신청](https://github.com/Willson-2019/Willson-Server/wiki/질문자-고민신청)
+  * [질문자 고민결제](https://github.com/Willson-2019/Willson-Server/wiki/질문자-고민결제)
   * [질문자 마이페이지](https://github.com/Willson-2019/Willson-Server/wiki/질문자-마이페이지)
 
 > 윌스너
