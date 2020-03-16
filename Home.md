@@ -11,14 +11,15 @@ test.willson.fun
   * [닉네임 중복](https://github.com/Willson-2019/Willson-Server/wiki/닉네임-중복)
 
 > 질문자
-  * [질문자 고민신청](https://github.com/Willson-2019/Willson-Server/wiki/질문자-고민신청)
-  * [질문자 고민결제](https://github.com/Willson-2019/Willson-Server/wiki/질문자-고민결제)
-  * [질문자 마이페이지](https://github.com/Willson-2019/Willson-Server/wiki/질문자-마이페이지)
+  * [고민신청](https://github.com/Willson-2019/Willson-Server/wiki/질문자-고민신청)
+  * [채팅](https://github.com/Willson-2019/Willson-Server/wiki/질문자-채팅)
+  * [고민결제](https://github.com/Willson-2019/Willson-Server/wiki/질문자-고민결제)
+  * [마이페이지](https://github.com/Willson-2019/Willson-Server/wiki/질문자-마이페이지)
 
 > 윌스너
   * [윌스너 신청](https://github.com/Willson-2019/Willson-Server/wiki/윌스너-신청)
-  * [윌스너 받은요청](https://github.com/Willson-2019/Willson-Server/wiki/윌스너-받은요청)
-  * [윌스너 마이페이지](https://github.com/Willson-2019/Willson-Server/wiki/윌스너-마이페이지)
+  * [받은요청](https://github.com/Willson-2019/Willson-Server/wiki/윌스너-받은요청)
+  * [마이페이지](https://github.com/Willson-2019/Willson-Server/wiki/윌스너-마이페이지)
 
 > 참고
   * [상태 타입](https://github.com/Willson-2019/Willson-Server/wiki/enum-type)
