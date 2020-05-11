@@ -14,12 +14,11 @@
 > 고민 타입
 * type.CONCERN = ["realtime", "reserve"];
 
+> 고민 상태
+type.CSTATUS = ["init", "matched", "unmatched", "complete", "empty", "unpaid"];
+
 > 매칭 상태
-* type.MATCH = ["init", "waiting", "chat", "complete"];
-  * null -> init 0: 매칭 알고리즘에 의해 윌스너가 매칭된 상태
-  * 0 -> waiting 1: 윌스너가 요청 수락한 상태
-  * 1 -> chat 2: 질문자가 최종 수락한 상태
-  * 2 -> complete 3: 상담 종료
+type.MATCH = ["init", "waiting", "chat", "complete", "reserve", "selected", "skipped"];
 
 > 유저 상태
 * type.STATUS = ["active", "inactive", "chatting"];
