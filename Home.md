@@ -25,3 +25,4 @@ Welcome to the Willson wiki!🐻
 
 > 참고
   * [상태 타입](https://github.com/Willson-2019/Willson-Server/wiki/enum-type)
+  * [FCM push](https://github.com/Willson-2019/Willson-Server/wiki/fcm-push)
