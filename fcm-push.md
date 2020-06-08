@@ -19,7 +19,7 @@ FCM PUSH 종류
 > 답변자 ver 2 : 질문자와 매칭 확정
 * title: '대화가 확정되었습니다'
 * body: '지금 바로 대화를 시작해보세요 :)'
-* type: 'fcm_realtime_match_confimed'
+* type: 'fcm_realtime_match_confirmed'
 
 ---
 응답예시
@@ -37,7 +37,7 @@ FCM PUSH 종류
     },
     data: {
       link: '{"action":"post"}',
-      type: 'fcm_realtime_match_confimed',
+      type: 'fcm_realtime_match_confirmed',
       content: '{"nickname":"test2","age":"20대 중반","gender":"여","category":"취업","direction":"비슷한 경험을 듣고 싶어요"}'
     }
   }
