@@ -30,8 +30,6 @@ FCM PUSH 종류
     "ttl": 3600000,
     "priority": "high",
     "notification": {
-      "icon": "ic_status_bar",
-      "click_action": "com.willson.beta.NOTIFICATION_ACTION"
     },
     "data": {
       "title": "대화가 확정되었습니다",
