@@ -10,6 +10,7 @@ Welcome to the Willson wiki!🐻
   * [회원가입](https://github.com/Willson-2019/Willson-Server/wiki/회원가입)
   * [토큰 재발행](https://github.com/Willson-2019/Willson-Server/wiki/토큰재발행)
   * [닉네임 중복](https://github.com/Willson-2019/Willson-Server/wiki/닉네임-중복)
+  * [이메일 중복](https://github.com/Willson-2019/Willson-Server/wiki/이메일-중복)
 
 > 질문자
   * [홈](https://github.com/Willson-2019/Willson-Server/wiki/질문자-홈)
