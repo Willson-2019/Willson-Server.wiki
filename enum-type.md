@@ -15,10 +15,10 @@
 * type.CONCERN = ["realtime", "reserve"];
 
 > 고민 상태
-type.CSTATUS = ["init", "matched", "unmatched", "complete", "empty", "unpaid"];
+* type.CSTATUS = ["init", "matched", "unmatched", "complete", "empty", "unpaid", "cancelled"];
 
 > 매칭 상태
-type.MATCH = ["init", "waiting", "chat", "complete", "reserve", "selected", "skipped"];
+* type.MATCH = ["init", "waiting", "chat", "complete", "reserve", "selected", "skipped", "timeout", "unmatched", "cancelled", "unreplied"];
 
 > 유저 상태
 * type.STATUS = ["active", "inactive", "chatting"];
