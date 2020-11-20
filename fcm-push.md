@@ -36,7 +36,7 @@ FCM PUSH 종류
       "body": "지금 바로 대화를 시작해보세요 :)",
       "link": "{"action":"post"}",
       "type": "fcm_realtime_match_confirmed",
-      "content": "{"nickname":"test2","age":"20대 중반","gender":"여","category":"취업","direction":"비슷한 경험을 듣고 싶어요"}"
+      "content": "{"nickname":"test2","age":"20대 중반","gender":"여","category":"취업","direction":"비슷한 경험을 듣고 싶어요","pic":"https://willson-v1.s3.ap-northeast-2.amazonaws.com/willsoner_image/willson_01.jpg"}"
     }
   }
 }
