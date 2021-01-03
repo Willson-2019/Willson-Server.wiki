@@ -1,9 +1,12 @@
 Welcome to the Willson wiki!🐻
 
 ## version 2
+> 질문자
   * [고민신청](https://github.com/Willson-2019/Willson-Server/wiki/v2-질문자-고민신청)
   * [채팅](https://github.com/Willson-2019/Willson-Server/wiki/v2-질문자-채팅)
 
+> 윌스너
+  * [윌스너 신청](https://github.com/Willson-2019/Willson-Server/wiki/v2-윌스너-신청)
 
 ## version 1   
 > 로그인 & 회원가입
