@@ -1,5 +1,5 @@
 Welcome to the Willson wiki!🐻
-
+> v1
 > 로그인 & 회원가입
   * [로그인](https://github.com/Willson-2019/Willson-Server/wiki/로그인)
   * [로그아웃](https://github.com/Willson-2019/Willson-Server/wiki/로그아웃)
@@ -24,3 +24,7 @@ Welcome to the Willson wiki!🐻
 > 참고
   * [상태 타입](https://github.com/Willson-2019/Willson-Server/wiki/enum-type)
   * [FCM push](https://github.com/Willson-2019/Willson-Server/wiki/fcm-push)
+
+> v2
+  * [고민신청](https://github.com/Willson-2019/Willson-Server/wiki/v2-질문자-고민신청)
+  * [채팅](https://github.com/Willson-2019/Willson-Server/wiki/v2-질문자-채팅)
