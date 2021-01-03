@@ -5,8 +5,6 @@ Welcome to the Willson wiki!🐻
   * [채팅](https://github.com/Willson-2019/Willson-Server/wiki/v2-질문자-채팅)
 
 
-***
-
 ## version 1   
 > 로그인 & 회원가입
   * [로그인](https://github.com/Willson-2019/Willson-Server/wiki/로그인)
