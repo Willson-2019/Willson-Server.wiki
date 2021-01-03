@@ -1,9 +1,5 @@
 Welcome to the Willson wiki!🐻
 
-## BASE URL
-```
----
-```
 > 로그인 & 회원가입
   * [로그인](https://github.com/Willson-2019/Willson-Server/wiki/로그인)
   * [로그아웃](https://github.com/Willson-2019/Willson-Server/wiki/로그아웃)
