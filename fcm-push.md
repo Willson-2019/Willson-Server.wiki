@@ -11,6 +11,16 @@ FCM PUSH 종류
 * body = '다시 한번 찾아볼까요?'
 * type = 'fcm_not_found_willsoner'
 
+> 질문자 ver 3 : 대화 확정 후 입장하지 않은 경우
+* title = 'OO 답변자님이 대화 시작을 기다리고 있어요 :)'
+* body = '지금 바로 입장해주세요!'
+* type = 'fcm_willsoner_waiting'
+
+> 질문자 ver 4 : 대화 확정 후 동의하지 않은 경우
+* title = 'OO 답변자님이 대화 시작을 기다리고 있어요 :)'
+* body = '지금 바로 입장해주세요!'
+* type = 'fcm_intro_willsoner'
+
 > 답변자 ver 1 : 고민이 도착한 경우
 * title = '당신이 도와줄 고민이 도착했어요'
 * body = '지금 바로 대화를 시작해보세요 :)'
@@ -20,6 +30,16 @@ FCM PUSH 종류
 * title: '대화가 확정되었습니다'
 * body: '지금 바로 대화를 시작해보세요 :)'
 * type: 'fcm_realtime_match_confirmed'
+
+> 답변자 ver 3 : 대화 확정 후 입장하지 않은 경우
+* title = 'OO 질문자님이 대화 시작을 기다리고 있어요 :)'
+* body = '지금 바로 입장해주세요!'
+* type = 'fcm_asker_waiting'
+
+> 답변자 ver 4 : 대화 확정 후 동의하지 않은 경우
+* title = 'OO 질문자님이 대화 시작을 기다리고 있어요 :)'
+* body = '지금 바로 입장해주세요!'
+* type = 'fcm_intro_asker'
 
 ---
 응답예시
