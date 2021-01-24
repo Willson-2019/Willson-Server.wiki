@@ -46,6 +46,11 @@ FCM PUSH 종류
 * body = '안내를 확인해주세요.'
 * type = 'fcm_chat_end'
 
+새로운 메시지 전송
+* title = 닉네임
+* body = 메시지 내용
+* type = 'fcm_new_message'
+
 ---
 응답예시
 ```json
