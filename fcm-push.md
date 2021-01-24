@@ -41,6 +41,11 @@ FCM PUSH 종류
 * body = '지금 바로 입장해주세요!'
 * type = 'fcm_intro_asker'
 
+> 대화 종료
+* title = '대화가 자동 종료되었습니다'
+* body = '안내를 확인해주세요.'
+* type = 'fcm_chat_end'
+
 ---
 응답예시
 ```json
