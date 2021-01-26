@@ -7,7 +7,8 @@ Welcome to the Willson wiki!🐻
 
 > 윌스너
   * [윌스너 신청](https://github.com/Willson-2019/Willson-Server/wiki/v2-윌스너-신청)
-
+  * [마이페이지](https://github.com/Willson-2019/Willson-Server/wiki/v2-윌스너-마이페이지)
+ 
 ## version 1   
 > 로그인 & 회원가입
   * [로그인](https://github.com/Willson-2019/Willson-Server/wiki/로그인)
