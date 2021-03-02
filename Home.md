@@ -17,6 +17,7 @@ Welcome to the Willson wiki!🐻
   * [토큰 재발행](https://github.com/Willson-2019/Willson-Server/wiki/토큰재발행)
   * [닉네임 중복](https://github.com/Willson-2019/Willson-Server/wiki/닉네임-중복)
   * [이메일 중복](https://github.com/Willson-2019/Willson-Server/wiki/이메일-중복)
+  * [휴대폰 인증](https://github.com/Willson-2019/Willson-Server/wiki/휴대폰-인증)
 
 > 질문자
   * [홈](https://github.com/Willson-2019/Willson-Server/wiki/질문자-홈)
